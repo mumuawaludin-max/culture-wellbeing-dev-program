@@ -42,7 +42,7 @@ nuansa warna netral dengan sentuhan ungu lembut, gaya foto editorial korporat ke
 | IMG-THINK-2 | `public/images/img-think-2.png` | 1:1 | Cara kami berpikir, kartu 2 |
 | IMG-THINK-3 | `public/images/img-think-3.png` | 1:1 | Cara kami berpikir, kartu 3 |
 | IMG-TESTI-UTAMA | `public/images/img-testi-utama.png` | 4:5 | Cerita pengguna, kartu utama |
-| IMG-OG | `public/images/img-og.png` | 1200x630 | Open Graph, meta tag |
+| IMG-OG | `public/images/img-og.png` | 512x512 (square) | Open Graph / Twitter share preview |
 
 > **IMG-TESTI-UTAMA jangan digenerate AI.** Kartu utama sekarang mengutip Meyda Sefira
 > (Actress & Influencer) sebagai narasumber, jadi pakai foto asli beliau, bukan hasil AI.
@@ -108,8 +108,26 @@ Minimalist conceptual still-life on warm cream background: a compass on a clean 
 ### IMG-THINK-3 (1:1)
 Minimalist conceptual still-life on warm cream background: two paper cups connected by string, soft studio light, single subtle purple accent.
 
-### IMG-OG (1200x630)
-Wide banner composition: diverse Indonesian professional team walking together through a bright modern office lobby toward camera, confident and energized, generous negative space on the left side for headline overlay.
+### IMG-OG (512x512, square) — bukan foto, pakai logo Fammi
+
+> **Superseded.** Slot ini semula direncanakan sebagai foto banner (lihat riwayat
+> git untuk prompt lama). Diganti jadi logo Fammi (mark ungu bulat dengan ikon
+> putih "fo"), bukan hasil generate AI, karena itu identitas visual resmi Fammi.
+> Simpan logo di `public/images/img-og.png` (512x512 atau kelipatannya persegi).
+> Ini juga dipakai sebagai dasar favicon, lihat bagian **Favicon** di bawah.
+
+## Favicon (tab browser, ikon iOS)
+
+Next.js mendeteksi otomatis dua nama file khusus ini di `src/app/`, tanpa perlu
+ubah kode apa pun begitu filenya ada:
+
+| File | Ukuran disarankan | Dipakai untuk |
+| --- | --- | --- |
+| `src/app/icon.png` | persegi, minimal 512x512 | Ikon tab browser (favicon modern) |
+| `src/app/apple-icon.png` | persegi, 180x180 | Ikon saat halaman disimpan ke home screen iOS |
+
+`src/app/favicon.ico` (bawaan scaffold lama) tetap dibiarkan sebagai fallback,
+tidak perlu dihapus. Browser modern akan memprioritaskan `icon.png` begitu ada.
 
 ## Logo mitra (LOGO-01 sampai LOGO-08) — sudah tidak dipakai di halaman
 

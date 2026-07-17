@@ -15,27 +15,27 @@ const jakarta = Plus_Jakarta_Sans({
   display: "swap",
 });
 
-const title = "Culture and Wellbeing Development Program | Fammi";
+const title = "Culture and Wellbeing Development Program | Fammi x The SWL";
 const description =
-  "An assessment-based culture and wellbeing development program for high-pressure work environments. Measured before the event, strengthened through applied workshops, sustained through monitoring.";
+  "Fammi x The SWL's assessment-based program for work pressure and team resilience: measured before the event, strengthened through applied workshops, and sustained through monitoring.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title,
   description,
-  applicationName: "Fammi",
+  applicationName: "Fammi x The SWL",
   openGraph: {
     title,
     description,
     type: "website",
     locale: "en_US",
-    siteName: "Fammi",
+    siteName: "Fammi x The SWL",
     images: [
       {
         url: "/images/img-og.png",
-        width: 1200,
-        height: 630,
-        alt: "A professional team walking together through a bright modern office lobby.",
+        width: 512,
+        height: 512,
+        alt: "The Fammi logo.",
       },
     ],
   },

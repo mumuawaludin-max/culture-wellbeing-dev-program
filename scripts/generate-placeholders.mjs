@@ -107,7 +107,7 @@ const IMAGE_SLOTS = [
   { name: "img-think-2", w: 800, h: 800 },
   { name: "img-think-3", w: 800, h: 800 },
   { name: "img-testi-utama", w: 800, h: 1000 }, // 4:5
-  { name: "img-og", w: 1200, h: 630 }, // OG banner
+  { name: "img-og", w: 512, h: 512 }, // OG/Twitter share image, square logo
 ];
 
 // Chrome lockups: header brand mark, the pitch-deck "Prepared for" credit, and
