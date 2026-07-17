@@ -11,8 +11,16 @@ export const siteConfig = {
   city: "Bandung",
   contactEmail: "henny.irniawan@fammi.ly",
   whatsappUrl: `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`,
-  /** Absolute base for Open Graph image URLs. Set NEXT_PUBLIC_SITE_URL on deploy. */
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://fammi.id",
+  /**
+   * Absolute base for Open Graph image URLs. "fammi.id" was a placeholder
+   * that never resolved, which silently broke every link preview (WhatsApp,
+   * Slack, etc. all fetch og:image from this base). Falls back to the live
+   * Vercel URL; override with NEXT_PUBLIC_SITE_URL once a custom domain is
+   * attached, so this line does not need to change again.
+   */
+  url:
+    process.env.NEXT_PUBLIC_SITE_URL ??
+    "https://culture-wellbeing-dev-program.vercel.app",
 } as const;
 
 export const sectionIds = {
